@@ -1,0 +1,16 @@
+display:flex  =>pour positionner des elements fils à l interieur d'un élement parent 
+              => on peut les positionner verticalement ou horizontalement 
+                      flex-direction : column  ou flex-direction :row 
+              => on peut gerer l espace entre les elements   => gap 
+              avec flex-direction:row
+                        => jusify-content pour aligner les elements fils horizontalement 
+                                =>   center , space-between  ; space-evenly , flex-start , flex-end 
+                        => align-items pour aligner les elements fils verticalement
+                                => baseline , strech , flex-start ......
+            avec flex-direction:column
+                        => jusify-content pour aligner les elements fils verticalement 
+                                =>   center , space-between  ; space-evenly , flex-start , flex-end 
+                        => align-items pour aligner les elements fils horizontalement
+                                => baseline , strech , flex-start ......                      
+
+              
